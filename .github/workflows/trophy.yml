@@ -1,8 +1,8 @@
 name: Generate trophy card
 
 on:
-  schedule: # execute every 12 hours
-    - cron: "* */24 * * *"
+  schedule:
+    - cron: "10 0 * * *"
 
   workflow_dispatch:
 
